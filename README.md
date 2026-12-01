@@ -1,3 +1,11 @@
+cp ciadpi-x86_64 ~/
+cd ~
+chmod +x ciadpi-x86_64
+./ciadpi-x86_64 -Kt,h -s0 -o1 -Ar -o1 -At -f-1 -r1+s -As
+
+
+
+
 <p align="center">
   <img src="gf26-header.png"
        alt="GF-26-01B"
