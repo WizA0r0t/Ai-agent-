@@ -3,6 +3,19 @@ cd ~
 chmod +x ciadpi-x86_64
 ./ciadpi-x86_64 -Kt,h -s0 -o1 -Ar -o1 -At -f-1 -r1+s -As
 
+sudo nano /etc/X11/xorg.conf.d/10-nvidia-custom.conf
+
+Section "Device"
+    Identifier     "Device0"
+    Driver         "nvidia"
+    VendorName     "NVIDIA Corporation"
+    Option         "ModeValidation" "AllowNonEdidModes, NoMaxPClkCheck, NoEdidMaxPClkCheck, NoHorizSyncCheck, NoVertRefreshCheck"
+EndSection
+
+
+xrandr --newmode "1080x1080_165.00" 295.00 1080 1184 1296 1512 1080 1083 1093 1185 -hsync +vsync
+
+xrandr --addmode DP-4 "1080x1080_165.00"
 
 
 
