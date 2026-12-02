@@ -17,6 +17,7 @@ xrandr --newmode "1080x1080_165.00" 295.00 1080 1184 1296 1512 1080 1083 1093 11
 
 xrandr --addmode DP-4 "1080x1080_165.00"
 
+nvidia-settings --assign CurrentMetaMode="DP-4: 1920x1080_165 +0+0 {ViewPortIn=1080x1080, ViewPortOut=1920x1080+0+0}"
 
 
 <p align="center">
