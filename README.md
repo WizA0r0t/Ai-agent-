@@ -1,3 +1,8 @@
+nvidia-settings --assign CurrentMetaMode="DP-4: 1920x1080_165 +0+0 {ViewPortIn=1080x1080, ViewPortOut=1920x1080+0+0}" && %command% -vulkan -language russian -nojoy ; nvidia-settings --assign CurrentMetaMode="DP-4: 1920x1080_165 +0+0"
+
+
+
+
 cp ciadpi-x86_64 ~/
 cd ~
 chmod +x ciadpi-x86_64
